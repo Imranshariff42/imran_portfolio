@@ -1680,3 +1680,7 @@ input, select, textarea {
 #main article#certifications {
     transform: translateY(-440px);
 }
+#intro .image.main {
+    max-width: 350px;
+    margin: 2rem auto;
+}
